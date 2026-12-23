@@ -15,7 +15,7 @@ export default function Footer() {
               logging guides, and zero-waste feeder comparisons.
             </p>
             <p className="mt-4 text-xs text-[#869b8e]">
-              Published by {LEGAL_OWNER.name} ({LEGAL_OWNER.location}) —{" "}
+              {LEGAL_OWNER.location} —{" "}
               <a
                 href={`mailto:${LEGAL_OWNER.email}`}
                 className="underline hover:text-white"
@@ -54,6 +54,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/carlos-eden-lingan-borja/" className="hover:text-white">
+                  Site Owner (Charlie Lingan)
+                </Link>
+              </li>
+              <li>
                 <Link href="/affiliate-disclosure/" className="hover:text-white">
                   Amazon Affiliate Disclosure
                 </Link>
@@ -89,8 +94,14 @@ export default function Footer() {
             to change.
           </p>
           <p className="mt-2">
-            © {new Date().getFullYear()} {SITE_DOMAIN} — {LEGAL_OWNER.name}. All rights
-            reserved.
+            © {new Date().getFullYear()} {SITE_DOMAIN}. This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-[#f59e0b]/60 underline-offset-2 hover:text-[#f59e0b] transition-colors"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . All rights reserved.
           </p>
         </div>
       </div>

@@ -50,6 +50,7 @@ export async function GET(
     entries = [
       { loc: `${SITE_URL}/`, lastmod: now, changefreq: "daily", priority: "1.0" },
       { loc: `${SITE_URL}/about/`, lastmod: now, changefreq: "monthly", priority: "0.6" },
+      { loc: `${SITE_URL}/carlos-eden-lingan-borja/`, lastmod: now, changefreq: "monthly", priority: "0.6" },
       { loc: `${SITE_URL}/affiliate-disclosure/`, lastmod: now, changefreq: "yearly", priority: "0.3" },
       { loc: `${SITE_URL}/privacy-policy/`, lastmod: now, changefreq: "yearly", priority: "0.3" },
       { loc: `${SITE_URL}/terms-of-service/`, lastmod: now, changefreq: "yearly", priority: "0.3" },
