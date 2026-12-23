@@ -484,7 +484,7 @@ export default function BirdSeedBudgetCalculator() {
             </button>
           </div>
           <span className="text-[11px] text-[#a7f3d0]">
-            Amazon Affiliate links (`nofollow sponsored`) — auto-localized US/ES.
+            Amazon affiliate links — auto-localized US/ES at no extra cost to you.
           </span>
         </div>
       </div>

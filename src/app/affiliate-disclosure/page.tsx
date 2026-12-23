@@ -35,8 +35,7 @@ export default function AffiliateDisclosurePage() {
         </p>
 
         <p>
-          Every outbound Amazon link on {SITE_DOMAIN} is marked with{" "}
-          <code>rel=&quot;nofollow sponsored&quot;</code>. Clicking an affiliate link never
+          Every outbound Amazon link on {SITE_DOMAIN} is clearly disclosed as an affiliate link. Clicking an affiliate link never
           increases the price you pay on Amazon. Affiliate commissions help fund our free bird
           seed calculators, consumption logging guides, and independent feeder comparisons.
         </p>
